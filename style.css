@@ -1,0 +1,28 @@
+body {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.5;
+
+    color: #3d4144;
+    background-color: #ffffff;
+
+    max-width: 644px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 22.5px;
+}
+
+a {
+    color: #2f7d95;
+}
+
+a:hover {
+    color: #235e70;
+}
